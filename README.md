@@ -1,31 +1,50 @@
-# food-nutrition-diet-medical-wisdom
+# Food Nutrition & Diet Web Application (Medical Wisdom)
 
-## Getting Started with Create React App
+A responsive and modern **React JS web application** focused on food nutrition, diet planning, and healthy lifestyle guidance.  
+This project was developed during training at **Technicise Software & Technologies Pvt. Ltd.**
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+---
 
-## Available Scripts
+## 🚀 Tech Stack
 
-In the project directory, you can run:
+- **Frontend:** React JS
+- **UI Design:** Material UI (MUI)
+- **Structure:** HTML5
+- **Styling:** CSS3
+- **State Handling:** React Hooks
 
-### `yarn start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+## ✨ Features
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+- Responsive and user-friendly UI
+- Food nutrition and diet information sections
+- Clean and reusable React components
+- Modern Material UI design system
+- Health and nutrition-focused content presentation
 
-### `yarn test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 📁 Project Structure
+/src
+├── components
+├── pages
+├── assets
+├── App.js
+└── index.js
 
-### `yarn build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 🎯 Purpose
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed! \
-For deployment please check this issue <https://github.com/sayan801/food-nutrition-diet-webapp-medical-wisdom/issues/101>
+Built as a training project to improve skills in:
+- React JS
+- Component-based architecture
+- UI development using Material UI
+- Responsive web design
+
+---
+
+## 👩‍💻 Developer
+
+**Animika Das**
