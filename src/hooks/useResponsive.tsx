@@ -1,0 +1,45 @@
+// @mui
+import { useTheme } from '@mui/material/styles'
+import useMediaQuery from '@mui/material/useMediaQuery'
+
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+export default function useResponsive(query: string, start: string | any, end: string | any) {
+  const theme = useTheme()
+
+  const mediaUp = useMediaQuery(theme.breakpoints.up(start))
+
+  const mediaDown = useMediaQuery(theme.breakpoints.down(start))
+
+  const mediaBetween = useMediaQuery(theme.breakpoints.between(start, end))
+
+  const mediaOnly = useMediaQuery(theme.breakpoints.only(start))
+
+  if (query === 'up') {
+    return mediaUp
+  }
+
+  if (query === 'down') {
+    return mediaDown
+  }
+
+  if (query === 'between') {
+    return mediaBetween
+  }
+
+  return mediaOnly
+}
+
+export function useWidth() {
+  const theme = useTheme()
+
+  const keys = [...theme.breakpoints.keys].reverse()
+
+  return (
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    keys.reduce((output: string | null, key: any) => {
+      const matches = useMediaQuery(theme.breakpoints.up(key))
+
+      return !output && matches ? key : output
+    }, null) || 'xs'
+  )
+}

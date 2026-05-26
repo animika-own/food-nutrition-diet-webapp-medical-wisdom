@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="497.52133"
+   height="497.7254"
+   viewBox="0 0 131.63585 131.68985"
+   version="1.1"
+   id="svg10378"
+   inkscape:version="1.2.2 (1:1.2.2+202212051552+b0a8486541)"
+   sodipodi:docname="food habit app.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview10380"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="false"
+     inkscape:zoom="0.70826913"
+     inkscape:cx="-125.65845"
+     inkscape:cy="274.61313"
+     inkscape:window-width="1920"
+     inkscape:window-height="1016"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1"
+     showguides="true" />
+  <defs
+     id="defs10375" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-0.17581842,-0.46235968)">
+    <path
+       style="fill:none;stroke:#fba45b;stroke-width:8.46667;stroke-linecap:round;stroke-dasharray:203.2, 8.46667;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
+       id="path11004"
+       transform="matrix(-0.89354124,0.44898112,-0.44897223,-0.89354571,0,0)"
+       sodipodi:type="arc"
+       sodipodi:cx="-28.824848"
+       sodipodi:cy="-87.687492"
+       sodipodi:rx="60.704918"
+       sodipodi:ry="60.704803"
+       sodipodi:start="0"
+       sodipodi:end="3.0853571"
+       sodipodi:open="true"
+       sodipodi:arc-type="arc"
+       d="m 31.88007,-87.687492 a 60.704918,60.704803 0 0 1 -58.998256,60.680808 60.704918,60.704803 0 0 1 -62.315618,-57.268839"
+       inkscape:export-filename="food-habit-24x24-3.svg"
+       inkscape:export-xdpi="4.7865353"
+       inkscape:export-ydpi="4.7865353" />
+    <path
+       style="fill:#2fad00;fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 75.138031,2.9895414 c 4.02338,-0.283023 7.658704,0.3210217 8.753244,1.3872478 0.660234,0.6431547 1.165326,2.8678442 -3.803884,6.5821838 -1.45503,1.087592 -3.23336,2.161452 -5.3783,3.129438 -14.579008,7.123687 -2.581253,-0.260087 2.68225,0.385545 4.04162,0.643631 4.28088,2.250866 2.27335,3.915757 -2.00753,1.664888 -5.52239,2.702742 -7.59693,3.646504 -2.1157,0.962483 -8.3105,0.679989 -10.15113,0.879887 -1.293024,0.140426 -5.404187,0.05074 -7.735961,-0.01506 -0.987524,-0.02787 -1.655899,-0.05144 -1.655899,-0.05144 4.176057,-12.244133 8.99933,-18.7651557 22.61326,-19.8600626 z"
+       id="path2460"
+       sodipodi:nodetypes="cssccsssscc"
+       inkscape:export-filename="24x24 2.svg"
+       inkscape:export-xdpi="4.7865353"
+       inkscape:export-ydpi="4.7865353" />
+    <path
+       style="fill:#f88017;fill-opacity:1;stroke:#f88017;stroke-width:0.264583;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 54.816371,25.932184 c 15.57211,-0.375997 27.17063,0.258888 27.17063,0.258888 5.537637,0.849482 9.846175,2.894396 11.141042,7.180515 0.517915,1.348163 0.191636,2.663435 -0.06984,3.897284 -4.074725,30.971535 -10.355484,63.588949 -16.446997,91.429939 -0.31922,1.47927 -15.451264,-0.93014 -17.158084,-2.5202 C 50.378319,91.567033 43.524339,70.460362 36.995113,38.507316 35.047755,26.270233 51.026958,26.094671 54.816371,25.932184 Z"
+       id="path5583"
+       sodipodi:nodetypes="cccccccc" />
+    <path
+       style="fill:none;stroke:#ffffff;stroke-width:8.46667;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
+       d="m 55.945609,35.746814 c 9.30006,0.0192 21.125668,-0.387616 28.044777,-0.420916"
+       id="path15739"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#ff1616;stroke-width:8.46667;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 84.036564,50.530568 c 0.0638,3.104753 -9.090673,48.616395 -9.982375,52.770822"
+       id="path11477"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#ff1616;stroke-width:8.46667;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
+       d="m 62.983543,69.882496 c 9.30006,0.0192 0.176211,0.103428 7.09532,0.07012"
+       id="path19746"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#ffffff;stroke-width:8.46667;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
+       d="m 44.903313,37.229809 c 2.154198,9.047148 15.714718,65.788421 17.363677,72.508251"
+       id="path19748"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#fba45b;stroke-width:8.46667;stroke-linecap:round;stroke-dasharray:203.2, 8.46667;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
+       id="path15860"
+       transform="matrix(0.89354124,-0.44898112,0.44897223,0.89354571,0,0)"
+       sodipodi:type="arc"
+       sodipodi:cx="29.574444"
+       sodipodi:cy="90.079414"
+       sodipodi:rx="60.704918"
+       sodipodi:ry="60.704803"
+       sodipodi:start="0.26618073"
+       sodipodi:end="2.8454673"
+       sodipodi:open="true"
+       sodipodi:arc-type="arc"
+       d="M 88.141491,106.04773 A 60.704918,60.704803 0 0 1 30.483303,150.77741 60.704918,60.704803 0 0 1 -28.488253,107.79407"
+       inkscape:export-filename="food-habit-24x24-3.svg"
+       inkscape:export-xdpi="4.7865353"
+       inkscape:export-ydpi="4.7865353" />
+  </g>
+</svg>

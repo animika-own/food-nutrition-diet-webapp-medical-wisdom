@@ -1,0 +1,95 @@
+{
+    "status": 1,
+    "patientObservationsList": [
+        {
+            "id": 12013,
+            "value": " 29",
+            "startDate": "2023-04-11T13:49:09.259000",
+            "endDate": null,
+            "isActive": true,
+            "createDate": "2023-07-21T15:26:16.011101",
+            "modifiedDate": "2023-07-21T15:26:16.011109",
+            "patientObservationType": {
+                "id": 12,
+                "displayValue": "BMI",
+                "name": "bmi",
+                "sequence": 12,
+                "createDate": "2023-05-09T22:27:26.708836"
+            },
+            "patientObservationInterpretation": null,
+            "patient": {
+                "id": 2974,
+                "created_at": "2023-02-24T17:41:49.444711",
+                "modified_at": "2023-05-12T17:03:55.303650",
+                "label": null,
+                "external_id": null,
+                "description": "How can I Keep Myself Fine",
+                "createDate": "2023-02-24T17:41:49.447179",
+                "modifiedDate": "2023-05-12T17:03:55.306417",
+                "guardianName": null,
+                "isActive": true,
+                "isFavourite": false,
+                "creator": 1222,
+                "owner": 1222,
+                "demographics": 3305,
+                "patientRelationshipWithOwner": 19,
+                "idProof": null,
+                "profilePicture": null,
+                "sexualOrientation": 1,
+                "maritialStatus": 2,
+                "patientDataImportConfigList": [],
+                "languagePreferred": [
+                    3,
+                    2,
+                    1
+                ],
+                "patientInsuranceList": []
+            }
+        },
+        {
+            "id": 12005,
+            "value": " 28",
+            "startDate": "2023-03-17T18:19:35.211000",
+            "endDate": null,
+            "isActive": true,
+            "createDate": "2023-07-21T15:26:15.908593",
+            "modifiedDate": "2023-07-21T15:26:15.908601",
+            "patientObservationType": {
+                "id": 12,
+                "displayValue": "BMI",
+                "name": "bmi",
+                "sequence": 12,
+                "createDate": "2023-05-09T22:27:26.708836"
+            },
+            "patientObservationInterpretation": null,
+            "patient": {
+                "id": 2974,
+                "created_at": "2023-02-24T17:41:49.444711",
+                "modified_at": "2023-05-12T17:03:55.303650",
+                "label": null,
+                "external_id": null,
+                "description": "How can I Keep Myself Fine",
+                "createDate": "2023-02-24T17:41:49.447179",
+                "modifiedDate": "2023-05-12T17:03:55.306417",
+                "guardianName": null,
+                "isActive": true,
+                "isFavourite": false,
+                "creator": 1222,
+                "owner": 1222,
+                "demographics": 3305,
+                "patientRelationshipWithOwner": 19,
+                "idProof": null,
+                "profilePicture": null,
+                "sexualOrientation": 1,
+                "maritialStatus": 2,
+                "patientDataImportConfigList": [],
+                "languagePreferred": [
+                    3,
+                    2,
+                    1
+                ],
+                "patientInsuranceList": []
+            }
+        }
+    ]
+}

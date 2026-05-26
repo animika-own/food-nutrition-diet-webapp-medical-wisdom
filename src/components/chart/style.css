@@ -1,0 +1,10 @@
+
+.container{
+    width: 100%;
+}
+
+#chartdiv{
+    width: 150vh;
+    height: 300px;
+    margin: 2px auto;
+}
